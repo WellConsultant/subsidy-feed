@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-03 13:00 JST",
+  "lastUpdate": "2026-11-20 00:00 JST",
   "campaignCount": 2,
   "totals": {
     "pv": 0,
@@ -1869,6 +1869,159 @@
           "orderView": 0,
           "purchase": 0,
           "revenue": 0
+        },
+        {
+          "date": "2026-11-04",
+          "day": 199,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-05",
+          "day": 200,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-06",
+          "day": 201,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-07",
+          "day": 202,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-08",
+          "day": 203,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-09",
+          "day": 204,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-10",
+          "day": 205,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-11",
+          "day": 206,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-12",
+          "day": 207,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-13",
+          "day": 208,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-14",
+          "day": 209,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-15",
+          "day": 210,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-16",
+          "day": 211,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-17",
+          "day": 212,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-18",
+          "day": 213,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-19",
+          "day": 214,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
+        },
+        {
+          "date": "2026-11-20",
+          "day": 215,
+          "pv": 0,
+          "cta": 0,
+          "orderView": 0,
+          "purchase": 0,
+          "revenue": 0
         }
       ]
     }
@@ -2861,6 +3014,91 @@
     },
     {
       "day": 198,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 199,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 200,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 201,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 202,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 203,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 204,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 205,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 206,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 207,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 208,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 209,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 210,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 211,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 212,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 213,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 214,
+      "purchase": 0,
+      "revenue": 0
+    },
+    {
+      "day": 215,
       "purchase": 0,
       "revenue": 0
     }
